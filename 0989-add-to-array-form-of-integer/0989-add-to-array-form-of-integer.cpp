@@ -1,9 +1,8 @@
 class Solution {
 public:
     vector<int> addToArrayForm(vector<int>& num, int k) {
-        int x = num.size();
         int extra = 0;
-        for(int i = x - 1 ; i >= 0 ; i--) {
+        for(int i = num.size() - 1 ; i >= 0 ; i--) {
             int rem = 0;
             if(k > 0) rem = k % 10;
             num[i] = num[i] + extra + rem;
