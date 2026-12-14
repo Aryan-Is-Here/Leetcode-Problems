@@ -197,6 +197,7 @@
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Aryan-Is-Here/Leetcode-Problems/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Aryan-Is-Here/Leetcode-Problems/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1920-build-array-from-permutation](https://github.com/Aryan-Is-Here/Leetcode-Problems/tree/master/1920-build-array-from-permutation) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Aryan-Is-Here/Leetcode-Problems/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2295-replace-elements-in-an-array](https://github.com/Aryan-Is-Here/Leetcode-Problems/tree/master/2295-replace-elements-in-an-array) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Aryan-Is-Here/Leetcode-Problems/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Aryan-Is-Here/Leetcode-Problems/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -293,6 +294,7 @@
 | [0200-number-of-islands](https://github.com/Aryan-Is-Here/Leetcode-Problems/tree/master/0200-number-of-islands) |
 | [0695-max-area-of-island](https://github.com/Aryan-Is-Here/Leetcode-Problems/tree/master/0695-max-area-of-island) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/Aryan-Is-Here/Leetcode-Problems/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Aryan-Is-Here/Leetcode-Problems/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -361,6 +363,7 @@
 | [0647-palindromic-substrings](https://github.com/Aryan-Is-Here/Leetcode-Problems/tree/master/0647-palindromic-substrings) |
 | [0877-stone-game](https://github.com/Aryan-Is-Here/Leetcode-Problems/tree/master/0877-stone-game) |
 | [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/Aryan-Is-Here/Leetcode-Problems/tree/master/1372-longest-zigzag-path-in-a-binary-tree) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Aryan-Is-Here/Leetcode-Problems/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3693-climbing-stairs-ii](https://github.com/Aryan-Is-Here/Leetcode-Problems/tree/master/3693-climbing-stairs-ii) |
 ## Game Theory
 |  |
