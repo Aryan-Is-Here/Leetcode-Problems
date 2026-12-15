@@ -6,31 +6,13 @@ public:
         vector<vector<int>>ans;
         for(int i = 0 ; i < m ; i++) {
             for(int j = 0 ; j < n ; j++) {
-                if(!land[i][j]) continue;
-                else if(land[i][j] == 1) {
-                    vector<int>a;
-                    a.push_back(i);
-                    a.push_back(j);
-                    int r1 = i , r2 = i , c1 = j , c2 = j;
-                    while(r2 + 1 < m && c2 + 1 < n && land[r2 + 1][c2 + 1] == 1 && (land[r2][c2 + 1] == 1 || land[r2  + 1][c2] == 1)) {
-                        r2++;
-                        c2++;
-                    }
-                    while(r2 + 1 < m && land[r2 + 1][c2]) r2++;
-                    while(c2 + 1 < n && land[r2][c2 + 1]) c2++;
-                    a.push_back(r2);
-                    a.push_back(c2);
-                    int c = ans.size() + 2; //encryption
-                    for(int x = r1 ; x <= r2 ; x++) {
-                        land[x][c1] = c;
-                        land[x][c2] = c;
-                    }
-                    ans.push_back(a);
-                }
-                if(land[i][j] != 1 && land[i][j] != 0) {
-                    int c = land[i][j] - 2; // decryption
-                    j = ans[c][3];
-                }
+                if(land[i][j] == 0) continue;
+                if(i > 0 && land[i-1][j] == 1) continue;
+                if(j > 0 && land[i][j-1] == 1) continue;
+                int r = i, c = j;
+                while(r + 1 < m && land[r+1][j] == 1) r++;
+                while(c + 1 < n && land[i][c+1] == 1) c++;
+                ans.push_back({i, j, r, c});
             }
         }
         return ans;
