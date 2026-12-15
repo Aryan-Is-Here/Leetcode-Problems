@@ -1,4 +1,4 @@
-static const int _ = [](){ ios::sync_with_stdio(false); cin.tie(nullptr); return 0; }();
+
 class Solution {
 public:
     vector<vector<int>> findFarmland(vector<vector<int>>& land) {
@@ -20,7 +20,7 @@ public:
                     while(c2 + 1 < n && land[r2][c2 + 1]) c2++;
                     a.push_back(r2);
                     a.push_back(c2);
-                    int c = ans.size() + 2;
+                    int c = ans.size() + 2; //encryption
                     for(int x = r1 ; x <= r2 ; x++) {
                         land[x][c1] = c;
                         land[x][c2] = c;
@@ -28,7 +28,7 @@ public:
                     ans.push_back(a);
                 }
                 if(land[i][j] != 1 && land[i][j] != 0) {
-                    int c = land[i][j] - 2;
+                    int c = land[i][j] - 2; // decryption
                     j = ans[c][3];
                 }
             }
