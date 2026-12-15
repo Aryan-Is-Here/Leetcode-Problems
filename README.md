@@ -86,6 +86,7 @@
 | [1038-binary-search-tree-to-greater-sum-tree](https://github.com/Aryan-Is-Here/Leetcode-Problems/tree/master/1038-binary-search-tree-to-greater-sum-tree) |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/Aryan-Is-Here/Leetcode-Problems/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
 | [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/Aryan-Is-Here/Leetcode-Problems/tree/master/1372-longest-zigzag-path-in-a-binary-tree) |
+| [1992-find-all-groups-of-farmland](https://github.com/Aryan-Is-Here/Leetcode-Problems/tree/master/1992-find-all-groups-of-farmland) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/Aryan-Is-Here/Leetcode-Problems/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [3319-k-th-largest-perfect-subtree-size-in-binary-tree](https://github.com/Aryan-Is-Here/Leetcode-Problems/tree/master/3319-k-th-largest-perfect-subtree-size-in-binary-tree) |
 ## Binary Tree
@@ -198,6 +199,7 @@
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Aryan-Is-Here/Leetcode-Problems/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Aryan-Is-Here/Leetcode-Problems/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1920-build-array-from-permutation](https://github.com/Aryan-Is-Here/Leetcode-Problems/tree/master/1920-build-array-from-permutation) |
+| [1992-find-all-groups-of-farmland](https://github.com/Aryan-Is-Here/Leetcode-Problems/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Aryan-Is-Here/Leetcode-Problems/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2295-replace-elements-in-an-array](https://github.com/Aryan-Is-Here/Leetcode-Problems/tree/master/2295-replace-elements-in-an-array) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Aryan-Is-Here/Leetcode-Problems/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -295,6 +297,7 @@
 | [0200-number-of-islands](https://github.com/Aryan-Is-Here/Leetcode-Problems/tree/master/0200-number-of-islands) |
 | [0695-max-area-of-island](https://github.com/Aryan-Is-Here/Leetcode-Problems/tree/master/0695-max-area-of-island) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/Aryan-Is-Here/Leetcode-Problems/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
+| [1992-find-all-groups-of-farmland](https://github.com/Aryan-Is-Here/Leetcode-Problems/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Aryan-Is-Here/Leetcode-Problems/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Binary Search Tree
 |  |
@@ -387,6 +390,7 @@
 | [0695-max-area-of-island](https://github.com/Aryan-Is-Here/Leetcode-Problems/tree/master/0695-max-area-of-island) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/Aryan-Is-Here/Leetcode-Problems/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/Aryan-Is-Here/Leetcode-Problems/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
+| [1992-find-all-groups-of-farmland](https://github.com/Aryan-Is-Here/Leetcode-Problems/tree/master/1992-find-all-groups-of-farmland) |
 ## Two Pointers
 |  |
 | ------- |
